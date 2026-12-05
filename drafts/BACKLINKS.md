@@ -220,3 +220,44 @@ Encaixam no teu perfil, mas não consegui confirmar as condições de submissão
 Espaçar não é timidez: uma rajada de menções no mesmo dia parece uma campanha, e várias delas seriam removidas. Espalhado por seis semanas parece um site a ganhar tracção — que é exactamente o que queres que o revisor do AdSense veja em Novembro.
 
 **Como medir:** Search Console → Links → Sites com ligações externas. Está em 0 hoje. A meta para resubmeter são 3–5 domínios distintos. O GSC demora semanas a reportar um link novo, por isso não te assustes com o silêncio das primeiras semanas.
+
+---
+
+## Estado a 2026-12-05 (verificado no Search Console e no GitHub)
+
+- **GSC → Links → externos: 1 domínio** (`pixit.gg`, apontando para a home com o texto "visit minimalist games"). Meta continua a ser 3–5.
+- **awesome-jsgames:** nenhum issue nem PR teu (pesquisa por "minimalist-games" devolve 0 resultados). O `CONTRIBUTING.md` do repo só tem o código de conduta; o README pede "discutir primeiro por issue", por isso abre o issue e, se não houver resposta em ~1 semana, o PR.
+- O calendário acima (Set/Out) ficou para trás. Não sei quais dos itens (Show HN, Reddit, itch.io, FreeGameDirectory) já publicaste: marca aqui o que já está feito.
+
+### awesome-jsgames — texto pronto
+
+Formato das entradas do README: `- [Nome](url) - descrição curta.` Secção **Puzzle** (as outras entradas de puzzle estão no fim da lista, antes de "### Running").
+
+**Issue** (título: `Add Minimalist Games (Sudoku, Minesweeper, 2048)`):
+
+```
+Hi! I'd like to suggest adding Minimalist Games to the Puzzle section.
+
+It's three classic puzzles (Sudoku, Minesweeper, 2048) written in vanilla
+HTML/CSS/JS with no framework or build step. MIT licensed, installable as a
+PWA and playable offline.
+
+Repo: https://github.com/digitalcodexstudio-commits/minimalist-games
+Play: https://minimalist-games.com
+
+Proposed entry:
+
+- [Minimalist Games](https://github.com/digitalcodexstudio-commits/minimalist-games) - Sudoku, Minesweeper and 2048 in vanilla JavaScript, no framework or build step. Sudoku generator guarantees a unique, logic-solvable solution; works offline as a PWA.
+
+Happy to open a PR if you prefer. Thanks for maintaining the list!
+```
+
+**PR** (só depois do issue; edita `README.md`, acrescenta a linha no fim da secção `### Puzzle`, depois da entrada "Block Blast Training Platform"):
+
+```
+Title: Add Minimalist Games to Puzzle
+
+Adds one entry to the Puzzle section (see issue #<número>).
+```
+
+Antes de abrir: confirma que o repo é público e que `LICENSE` está na raiz.
